@@ -18,7 +18,7 @@ bool contaAtiva[MAX_CONTAS];
 int contaMovimentacao[MAX_MOVIMENTACOES];
 char tipoMovimentacao[MAX_MOVIMENTACOES];
 double valorMovimentacao[MAX_MOVIMENTACOES];
-double valorDeposito; // valor em  que o cliente deseja depositar.
+double valorDeposito; 
 
 int contaConsulta, contaSaldo;
 int contaAlterar, novoTipo, contaStatus;
