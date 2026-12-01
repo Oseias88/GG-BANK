@@ -69,7 +69,7 @@ bool numeroRepetido;
 
             numeroRepetido = false;
 
-            for (int i = 0; i < quantidadeContas; i++) {
+            for (int i = 0; i < quantidadeContas; i++) { //executa o bloco varias vezes de uma forma mais controlada
 
                 if (numeroConta[quantidadeContas] == numeroConta[i]) {
                     numeroRepetido = true;
