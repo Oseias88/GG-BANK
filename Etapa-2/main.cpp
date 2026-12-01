@@ -1,13 +1,13 @@
 #include <iostream>
 #include <string>
-using namespace std; //evita usar a cada momento std::cout, std::cin, std::string
+using namespace std; 
 
 int main () {
     
 const int MAX_CONTAS = 100;
 const int MAX_MOVIMENTACOES = 500;
     
-// Vetores para armazenar os dados de ate 100 contas
+// Vetores 
 int numeroConta[MAX_CONTAS];
 string nomeCliente[MAX_CONTAS];
 string cpf[MAX_CONTAS];
