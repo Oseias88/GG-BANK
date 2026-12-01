@@ -157,9 +157,9 @@ bool numeroRepetido;
 
         cout << "------------------------" << endl;
 
-    } // Fecha o for.
+    } 
 
-    } // Fecha o else.
+    } 
 
     break; // Finaliza o case 2.
 
